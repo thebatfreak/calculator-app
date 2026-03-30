@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>Calculator</h1>
+
+  <input id="expr" placeholder="Enter expression">
+  <h3 id="result"></h3>
+
+  <div class="buttons">
+    <button onclick="add('7')">7</button>
+    <button onclick="add('8')">8</button>
+    <button onclick="add('9')">9</button>
+    <button onclick="add('/')">÷</button>
+
+    <button onclick="add('4')">4</button>
+    <button onclick="add('5')">5</button>
+    <button onclick="add('6')">6</button>
+    <button onclick="add('*')">×</button>
+
+    <button onclick="add('1')">1</button>
+    <button onclick="add('2')">2</button>
+    <button onclick="add('3')">3</button>
+    <button onclick="add('-')">−</button>
+
+    <button onclick="add('0')">0</button>
+    <button onclick="add('.')">.</button>
+    <button class="equal" onclick="calculate()">=</button>
+    <button onclick="add('+')">+</button>
+
+    <button onclick="add('sqrt(')">√</button>
+    <button onclick="add('log(')">log</button>
+    <button onclick="add('^')">^</button>
+    <button class="clear" onclick="clearInput()">C</button>
+
+    <button onclick="nCr()">nCr</button>
+    <button onclick="nPr()">nPr</button>
+    <button onclick="integral()">∫</button>
+    <button onclick="matrixAdd()">A+B</button>
+    <button onclick="matrixMultiply()">A×B</button>
+    <button onclick="matrixDet()">det(A)</button>
+    <button onclick="matrixInv()">A⁻¹</button>
+</div>
+<canvas id="graph" width="300" height="200"></canvas>
+<button onclick="plotGraph()">Plot Graph</button>
+<script src="script.js"></script>
+</body>
+</html>
